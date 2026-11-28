@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080b1b"><title>OMNIVERSE</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="backdrop" id="backdrop"></div><div class="veil"></div>
+  <header class="topbar"><div class="brand"><span class="brand-mark">✦</span><span>OMNIVERSE</span><small>PERSONAL MULTIVERSE</small></div><div class="top-actions"><button id="wallpaperBtn" class="icon-btn" title="Choose a custom wallpaper">▧ <span>SET WALLPAPER</span></button><button id="themeBtn" class="icon-btn" title="Change theme">◐ <span>THEME</span></button><button id="settingsBtn" class="icon-btn" title="Settings">⚙ <span>SETTINGS</span></button></div></header>
+  <main class="layout">
+    <section class="hero"><div class="eyebrow"><i></i> YOUR SPACE IS READY</div><h1>HEY <span>Omansh</span></h1><p class="hero-sub">A universe of possibility, one tab away.</p><div class="search-wrap"><span>⌕</span><form id="searchForm"><input id="searchInput" type="search" placeholder="Search the web or enter a destination…" autocomplete="off"><kbd>↵</kbd></form></div><div class="hero-controls"><button class="primary-btn" id="voiceBtn"><span>◖</span> <span id="voiceLabel">PLAY JARVIS INTRO</span></button><button class="primary-btn" id="assistantBtn" type="button">🎙 START LISTENING</button><span class="microcopy" id="voiceHint">Automatic voice greeting · Chrome may block autoplay</span></div></section>
+    <section class="quicklinks panel"><div class="panel-head"><div><span class="eyebrow">YOUR LAUNCHPAD</span><h2>Quick access</h2></div><button id="addAppBtn" class="add-btn">＋ ADD APP</button></div><div id="appsGrid" class="apps-grid"></div></section>
+    <section class="work panel"><div class="panel-head"><div><span class="eyebrow">FOCUS MODE</span><h2>My Work <span class="count" id="taskCount">0</span></h2></div><button id="importBtn" class="subtle-btn">⇧ IMPORT</button></div><div id="taskList" class="task-list"></div><form id="taskForm" class="task-form"><input id="taskInput" placeholder="Add a task to your list…"><button aria-label="Add task">＋</button></form><p class="integration-note">Manual list · ChatGPT Work task integration unavailable</p></section>
+    <aside class="widgets"><section class="clock panel"><span class="eyebrow">LOCAL TIME</span><div id="clock" class="clock-time">--:--</div><div id="date" class="clock-date">Loading date</div><div class="clock-rule"></div><div class="clock-foot"><span>✦ YOUR SPACE</span><span id="wallpaperName">COSMIC</span></div></section>
+      <section class="weather panel"><div class="panel-head compact"><div><span class="eyebrow">THE WORLD OUTSIDE</span><h2>Weather</h2></div><button id="weatherLocation" class="tiny-btn" title="Set location">⌖</button></div><div id="weatherContent" class="widget-loading">Choose a city to load weather</div></section>
+        <section class="market panel"><div class="panel-head compact"><div><span class="eyebrow">MMTC-PAMP • INR / GRAM</span><h2>MMTC-PAMP gold</h2></div><span class="live-dot" id="goldStatus"></span></div><div class="gold-values"><div><span>22K REF*</span><strong id="gold22">—</strong></div><div><span>24K 999.9+</span><strong id="gold24">—</strong></div></div><div id="goldChange" class="gold-change">Loading daily change…</div><div class="gold-chart-wrap"><div class="gold-chart-head"><span>24K MMTC-PAMP • DAILY HISTORY</span><span id="goldChartRange"></span></div><svg id="goldChart" class="gold-chart" viewBox="0 0 320 82" preserveAspectRatio="none" role="img" aria-label="Daily 24 karat gold price chart"></svg><div id="goldChartDates" class="gold-chart-dates"></div></div><div class="widget-foot" id="goldNote">Checking MMTC-PAMP official daily rate…</div><a class="gold-source" href="https://www.mmtcpamp.com/gold-silver-rate-today" target="_blank" rel="noopener noreferrer">OPEN OFFICIAL MMTC-PAMP RATE ↗</a></section>
+      <section class="battery panel"><span class="eyebrow">DEVICE STATUS</span><div class="battery-line"><span>Battery</span><strong id="batteryText">Checking…</strong></div><div class="battery-track"><i id="batteryFill"></i></div><div class="widget-foot" id="batteryNote">Availability depends on your browser and device.</div></section></aside>
+  </main>
+  <footer><span>DESIGNED FOR THE IN-BETWEEN</span><span>✦ &nbsp; YOUR PERSONAL DASHBOARD</span></footer>
+  <dialog id="modal"><form method="dialog" id="modalForm"><div class="modal-head"><span class="eyebrow">PERSONALIZE YOUR OMNIVERSE</span><button class="close-btn" value="cancel">×</button></div><div class="modal-body" id="modalBody"></div><div class="modal-actions"><button class="subtle-btn" value="cancel">CLOSE</button><button class="primary-btn" id="modalSave" value="default">SAVE CHANGES</button></div></form></dialog>
+  <input id="fileImport" type="file" accept=".txt,.json,text/plain,application/json" hidden>
+  <input id="wallpaperInput" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+  <script src="app.js"></script>
+</body></html>
+

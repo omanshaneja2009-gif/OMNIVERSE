@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "OMNIVERSE \u2014 New Tab Dashboard",
+  "version": "1.9.0",
+  "description": "A customisable Chrome new-tab dashboard with shortcuts, tasks, weather and voice controls.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.open-meteo.com/*",
+    "https://geocoding-api.open-meteo.com/*",
+    "https://www.google.com/*",
+    "https://r.jina.ai/*"
+  ]
+}
