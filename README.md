@@ -4,12 +4,6 @@ A customisable Chrome New Tab experience for your everyday browser workflow. OMN
 
 Built with **HTML, CSS and vanilla JavaScript** using **Chrome Extensions Manifest V3**. No build step or JavaScript framework is required.
 
-## Preview
-
-![OMNIVERSE dashboard overview](screenshots/dashboard-overview.jpg)
-
-![OMNIVERSE dashboard widgets](screenshots/dashboard-widgets.jpg)
-
 ## Features
 
 - **Personalised wallpapers** — choose a JPG, PNG or WebP image; OMNIVERSE resizes and compresses it before saving locally in Chrome extension storage. Restore the default cosmic gradient at any time.
@@ -66,12 +60,7 @@ OMNIVERSE does not request browsing history, tabs, bookmarks or geolocation perm
 
 ```text
 OMNIVERSE/
-├── assets/
-│   └── icon.svg
-├── screenshots/
-│   ├── dashboard-overview.jpg
-│   ├── dashboard-widgets.jpg
-│   └── chrome-installation.jpg
+├── icon.svg
 ├── app.js
 ├── manifest.json
 ├── newtab.html
